@@ -1,6 +1,6 @@
 @font-face {
   font-family: 'Toxigenesis';
-  src: url('../fonts/toxigenesis_bd.ttf') format('truetype');
+  src: url('..fonts/toxigenesis_bd.ttf') format('truetype');
   font-weight: normal;
   font-style: normal;
 }
@@ -316,13 +316,13 @@ canvas.particles-js-canvas-el {
   color: white;
   padding: 40px 20px;
   
-  background-image: url('../images/home1-img.jpg');
+  background-image: url('..images/home1-img.jpg');
   position: relative;
   height: 50vh;
   display: flex;
   flex-direction: column;
  
-  background: url('../images/home1-img.jpg') no-repeat center center;
+  background: url('..images/home1-img.jpg') no-repeat center center;
   background-size: cover;
   z-index: 1;
 }
@@ -652,7 +652,7 @@ footer {
   margin-top: -3rem;
   margin-left: -3rem;
   margin-right: -3rem;
-  background-image: url("/career-page-img.webp");
+  background-image: url("career-page-img.webp");
   height: 50vh;
   background-size: cover;
   background-position: center;
@@ -1471,7 +1471,7 @@ font-size: 1.2rem;
   margin-top: -3rem;
   margin-left: -3rem;
   margin-right: -3rem;
- background-image: url("/images/career-page-img.webp");
+ background-image: url("images/career-page-img.webp");
  height: 50vh;
   position: relative;
   background-size: cover;
